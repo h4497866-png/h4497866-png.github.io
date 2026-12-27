@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SKY RUSH: Unknown Dimensions</title>
+<meta name="description" content="Fight giant bosses, choose your gate and evolve to maximum power. SKY RUSH for Android, on Google Play.">
+<meta property="og:title" content="SKY RUSH: Unknown Dimensions"><meta property="og:description" content="Fight giant bosses, choose your gate and evolve to maximum power."><meta property="og:image" content="https://h4497866-png.github.io/skyrush/banner.jpg"><meta property="og:type" content="website">
+<link rel="icon" href="skyrush/icon.png">
+<style>
+*{box-sizing:border-box;margin:0}body{background:#050d1c;color:#dfe9f7;font:17px/1.65 system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+main,footer{max-width:920px;margin:auto;padding:0 18px}#lang{position:absolute;top:12px;inset-inline-end:12px;z-index:2;font:inherit;font-size:15px;color:#fff;background:#050d1ccc;border:1px solid #4a6a94;border-radius:10px;padding:8px 14px;min-height:44px}
+.hero{display:block;width:100%;max-width:1100px;height:auto;margin:auto}h1{font-size:clamp(28px,7vw,46px);line-height:1.2;color:#ffd887;margin:26px 0 10px}.lead{font-size:19px;max-width:38em}
+.play{display:inline-block;margin:22px 0 6px;padding:15px 30px;border-radius:14px;background:#f2bd4e;color:#101a2b;font-weight:700;font-size:19px;text-decoration:none}.play:hover{background:#ffd069}.play:focus-visible,#lang:focus-visible,a:focus-visible{outline:3px solid #6fc3ff;outline-offset:3px}.note{color:#9db2cd;font-size:15px}
+h2{font-size:23px;color:#fff;margin:42px 0 14px}.shots{display:flex;gap:12px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x proximity}.shots img{width:210px;height:auto;aspect-ratio:9/16;border-radius:14px;flex:none;scroll-snap-align:start}
+.vid{width:min(100%,330px);aspect-ratio:9/16;border:0;border-radius:16px;display:block;background:#0b1a33}li{margin-bottom:8px}ul{padding-inline-start:22px}
+footer{margin-top:50px;padding-top:20px;padding-bottom:40px;border-top:1px solid #1e3352;font-size:15px}footer a{color:#8cc8ff;margin-inline-end:18px;display:inline-block;padding:8px 0}
+</style>
+</head>
+<body>
+<button id="lang" type="button">العربية</button>
+<img class="hero" src="skyrush/banner.jpg" width="1400" height="700" alt="SKY RUSH: Unknown Dimensions">
+<main>
+<h1 dir="ltr" style="text-align:start">SKY RUSH</h1>
+<p class="lead" data-ar="قد طائرتك فوق مدينة النيون، واجه الزعماء العمالقة، واختر بوابتك إلى المجهول.">Fly over the neon city, face giant bosses and choose your gate to the unknown.</p>
+<a class="play" href="https://play.google.com/store/apps/details?id=com.aziz.skyrush.independent" data-ar="نزّلها من Google Play">Get it on Google Play</a>
+<p class="note" data-ar="لأجهزة أندرويد. تحتوي اللعبة على إعلانات وتحتاج إلى الإنترنت.">For Android. The game contains ads and needs an internet connection.</p>
+<h2 data-ar="شاهد اللعب">Watch it played</h2>
+<iframe class="vid" id="vid" title="SKY RUSH video" loading="lazy" allow="encrypted-media;picture-in-picture;fullscreen" src="about:blank"></iframe>
+<h2 data-ar="من داخل اللعبة">From the game</h2>
+<div class="shots" id="shots" tabindex="0"></div>
+<h2 data-ar="ماذا ستجد فيها">What is inside</h2>
+<ul>
+<li data-ar="ثلاث طائرات: الصقر والشمس والشبح.">Three ships: Falcon, Solar and Phantom.</li>
+<li data-ar="ثمانية مستويات للقوة تتطور إليها أثناء الرحلة.">Eight power levels to evolve through during a flight.</li>
+<li data-ar="بوابات آمنة وخطيرة ومجهولة، وكل واحدة تغيّر رحلتك.">Safe, dangerous and unknown gates that change your flight.</li>
+<li data-ar="مهمات ومكافآت يومية وترقيات في الحظيرة.">Daily missions, rewards and hangar upgrades.</li>
+</ul>
+</main>
+<footer><a href="https://h4497866-png.github.io/sky-rush-privacy/" data-ar="سياسة الخصوصية">Privacy policy</a></footer>
+<script>
+const T=[...document.querySelectorAll('[data-ar]')].map(e=>[e,e.textContent,e.dataset.ar]),B=document.getElementById('lang');let ar;
+function set(v){ar=v;document.documentElement.lang=v?'ar':'en';document.documentElement.dir=v?'rtl':'ltr';for(const[e,en,a]of T)e.textContent=v?a:en;B.textContent=v?'English':'العربية';
+document.getElementById('vid').src='https://www.youtube-nocookie.com/embed/'+(v?'4HKLsZr1zsU':'3vk2Z0HVwuM');
+document.getElementById('shots').innerHTML=[1,2,3,4,5].map(i=>`<img src="skyrush/${v?'ar':'en'}-${i}.jpg" width="450" height="800" loading="lazy" alt="${v?'لقطة من اللعبة':'Game screenshot'} ${i}">`).join('')}
+B.onclick=()=>set(!ar);set((navigator.language||'').startsWith('ar'));
+</script>
+</body>
+</html>
